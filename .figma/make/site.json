@@ -1,0 +1,10 @@
+{
+  "description": "Explore a handcrafted 2D adventure as four distinct heroes, using unique abilities to solve puzzles, battle creatures, uncover secrets, and journey through vibrant worlds.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
